@@ -22,9 +22,9 @@ Examples of unacceptable behavior by visitors include:
 This Code of Conduct applies within all spaces associated with this repository—including GitHub issues, comments, and direct communications regarding **Alicia.design**.
 
 ## Enforcement
-The sole maintainer (**Alicia Jarvis**) holds the right and responsibility to remove, edit, or close issues, comments, or unsolicited pull requests that do not align with this Code of Conduct, and to block temporarily or permanently any user engaging in inappropriate, threatening, offensive, or harmful behavior.
+The sole maintainer **Alicia Jarvis** holds the right and responsibility to remove, edit, or close issues, comments, or unsolicited pull requests that do not align with this Code of Conduct, and to block temporarily or permanently any user engaging in inappropriate, threatening, offensive, or harmful behavior.
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by contacting the maintainer directly at **[hello@alicia.design]**. All reports will be reviewed privately and fairly.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by contacting the maintainer directly at **hello@alicia.design**. All reports will be reviewed privately and fairly.
 
 ## Attribution
 This Code of Conduct is adapted from the [Contributor Covenant](https://contributor-covenant.org), version 2.1, available at https://contributor-covenant.org.
